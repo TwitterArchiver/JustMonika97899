@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1806043502771593216",
+    "conversation_id": "2120575887393612028",
+    "created_at": "2026-11-11T18:19:58.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T19:19:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120582319312708034"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2109505568155312128",
+          "start": 0,
+          "username": "hotokawa1016"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120582319312708034",
+    "in_reply_to_user_id": "2109505568155312128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120575887393612028",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hotokawa1016 呀米呀米"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1806043502771593216",
+        "conversation_id": "2120575887393612028",
+        "created_at": "2026-11-11T18:19:58.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:19:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120582319312708034"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2109505568155312128",
+              "start": 0,
+              "username": "hotokawa1016"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120582319312708034",
+        "in_reply_to_user_id": "2109505568155312128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120575887393612028",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hotokawa1016 呀米呀米"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109505568155312128",
+        "conversation_id": "2120575887393612028",
+        "created_at": "2026-11-11T17:54:24.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T18:54:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120575887393612028"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120575887393612028",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "丢掉手里的美金刚 多吃一点泡椒泡面"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T19:15:08.000Z",
+        "description": "不键政，很温良，2006.04.08/生理女/泛性恋 本号大部分内容为欧滴/负能/自设稿件相关，直fo/点赞就是喜欢你，期待能和大家好好相处！我割🔪我o💊我吐😖 新加坡本科休学中…\n\n@xiaoyi00114514 亦❄️\n@Li_fu53036 为你祈愿\n@woaiuai0721 牢朱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 92,
+                "username": "xiaoyi00114514"
+              },
+              {
+                "end": 123,
+                "start": 112,
+                "username": "Li_fu53036"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "woaiuai0721"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mo34905",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mo34905",
+                "start": 0,
+                "url": "https://t.co/tsQcuI9PwW"
+              }
+            ]
+          }
+        },
+        "id": "1806043502771593216",
+        "is_identity_verified": false,
+        "location": "祈愿你我幸福之地",
+        "most_recent_tweet_id": "2120582319312708034",
+        "name": "Just Monika aa aa a",
+        "pinned_tweet_id": "2024213765366173830",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 268,
+          "like_count": 1756,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 622
+        },
+        "url": "https://t.co/tsQcuI9PwW",
+        "username": "JustMonika97899",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-12T04:46:47.000Z",
+        "description": "我是川川/💊/🔪/雑多垢/有女友🩵\n这一世我要夺回属于我的一切\n互fo请私信！/提问箱：https://t.co/VVWoTMk4PU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "3words.ngl.link/hotokawa030",
+                "end": 67,
+                "expanded_url": "https://3words.ngl.link/hotokawa030",
+                "start": 44,
+                "url": "https://t.co/VVWoTMk4PU"
+              }
+            ]
+          }
+        },
+        "id": "2109505568155312128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120581047670939916",
+        "name": "虚空薯条教主3.0",
+        "pinned_tweet_id": "2114079876169027841",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109505568155312128/1793824927",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119842740267819008/rVMFXcie_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 182,
+          "like_count": 830,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 374
+        },
+        "url": "",
+        "username": "hotokawa1016",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

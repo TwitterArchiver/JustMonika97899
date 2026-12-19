@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1806043502771593216",
+    "conversation_id": "2122145116458803273",
+    "created_at": "2026-11-16T02:13:17.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T03:13:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122150987930784168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2121604291773583360",
+          "start": 0,
+          "username": "chuan_66123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122150987930784168",
+    "in_reply_to_user_id": "2121604291773583360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122145116458803273",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chuan_66123 好厉害、"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15166,
+        "height": 1280,
+        "media_key": "13_2122144988410904576",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122144988410904576/img/I6bQmXvjJdVl-49m.jpg",
+        "public_metrics": {
+          "view_count": 9
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122144988410904576/vid/avc1/320x568/7U63bNnnrt3Cvpqy.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122144988410904576/vid/avc1/480x852/PcbAzM67jQChqA01.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122144988410904576/vid/avc1/720x1280/_046womHPOS-hoUZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122144988410904576/pl/God8kLEwsyNEcgUH.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1806043502771593216",
+        "conversation_id": "2122145116458803273",
+        "created_at": "2026-11-16T02:13:17.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T03:13:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122150987930784168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2121604291773583360",
+              "start": 0,
+              "username": "chuan_66123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122150987930784168",
+        "in_reply_to_user_id": "2121604291773583360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122145116458803273",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chuan_66123 好厉害、"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122144988410904576"
+          ]
+        },
+        "author_id": "2121604291773583360",
+        "conversation_id": "2122145116458803273",
+        "created_at": "2026-11-16T01:49:57.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T02:49:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122145116458803273"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/moFfJNsFgX",
+              "end": 62,
+              "expanded_url": "https://x.com/chuan_66123/status/2122145116458803273/video/1",
+              "media_key": "13_2122144988410904576",
+              "start": 39,
+              "url": "https://t.co/moFfJNsFgX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122145116458803273",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122144988410904576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我真的蛮喜欢这个的声音我要在这儿再发一遍\n*特此声明 ：这是特效化妆内置血包 https://t.co/moFfJNsFgX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T19:15:08.000Z",
+        "description": "不键政，很温良，2006.04.08/生理女/泛性恋 本号大部分内容为欧滴/负能/自设稿件相关，直fo/点赞就是喜欢你，期待能和大家好好相处！我割🔪我o💊我吐😖 新加坡本科休学中…\n\n@xiaoyi00114514 亦❄️\n@Li_fu53036 为你祈愿\n@woaiuai0721 牢朱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 92,
+                "username": "xiaoyi00114514"
+              },
+              {
+                "end": 123,
+                "start": 112,
+                "username": "Li_fu53036"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "woaiuai0721"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mo34905",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mo34905",
+                "start": 0,
+                "url": "https://t.co/tsQcuI9PwW"
+              }
+            ]
+          }
+        },
+        "id": "1806043502771593216",
+        "is_identity_verified": false,
+        "location": "祈愿你我幸福之地",
+        "most_recent_tweet_id": "2122150987930784168",
+        "name": "Just Monika aa aa a",
+        "pinned_tweet_id": "2024213765366173830",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 269,
+          "like_count": 1790,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 627
+        },
+        "url": "https://t.co/tsQcuI9PwW",
+        "username": "JustMonika97899",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-14T14:05:11.000Z",
+        "description": "我是虚空薯条教主！/20↑/雑多垢/病み垢/よろしくぴ\n無言フォロー失礼しました!/直fo＝喜欢你\n🔪/💊/🚬/有女友 我们很相爱~\n背景是自设",
+        "id": "2121604291773583360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122146213269246443",
+        "name": "虚空🍟教主4.0",
+        "pinned_tweet_id": "2121858989491450299",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2121604291773583360/1794665310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122078248830156800/WlwqA3Yw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 88,
+          "like_count": 143,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "chuan_66123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

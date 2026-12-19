@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-10-20T18:37:38",
+  "last_updated": "2026-12-19T18:12:16",
   "html": {
     "https://web.archive.org/web/20260218155604if_/https://twitter.com/JustMonika97899/status/2024150935329788373": {
       "status": "done",
@@ -2411,6 +2411,438 @@
     "https://web.archive.org/web/20260828221745if_/https://twitter.com/JustMonika97899/status/2093463072107364532": {
       "status": "done",
       "last_updated": "2026-09-08T07:20:47"
+    },
+    "https://web.archive.org/web/20260911091719if_/https://twitter.com/JustMonika97899/status/2098340098333192672": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:00"
+    },
+    "https://web.archive.org/web/20260908095004if_/https://twitter.com/JustMonika97899/status/2097261176476586383": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:00"
+    },
+    "https://web.archive.org/web/20260910021354if_/https://twitter.com/JustMonika97899/status/2097871153893458053": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:00"
+    },
+    "https://web.archive.org/web/20260908022824if_/https://twitter.com/JustMonika97899/status/2097150027399627048": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:01"
+    },
+    "https://web.archive.org/web/20260911103110if_/https://twitter.com/JustMonika97899/status/2098358684246221127": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:01"
+    },
+    "https://web.archive.org/web/20260909120314if_/https://twitter.com/JustMonika97899/status/2097657078722732319": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:01"
+    },
+    "https://web.archive.org/web/20260911052631if_/https://twitter.com/JustMonika97899/status/2098282015770767814": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:01"
+    },
+    "https://web.archive.org/web/20260911103113if_/https://twitter.com/JustMonika97899/status/2098358697970024502": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:01"
+    },
+    "https://web.archive.org/web/20260910020905if_/https://twitter.com/JustMonika97899/status/2097869941114622305": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:06"
+    },
+    "https://web.archive.org/web/20260911103737if_/https://twitter.com/JustMonika97899/status/2098360305235718606": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:08"
+    },
+    "https://web.archive.org/web/20260915172602if_/https://twitter.com/JustMonika97899/status/2099912638335738003": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:08"
+    },
+    "https://web.archive.org/web/20260911215529if_/https://twitter.com/JustMonika97899/status/2098530896517431409": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:12",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260911215529if_/https://twitter.com/JustMonika97899/status/2098530896517431409",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20260913060223if_/https://twitter.com/JustMonika97899/status/2099015819112149425": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:12",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260913060223if_/https://twitter.com/JustMonika97899/status/2099015819112149425",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20260913115733if_/https://twitter.com/JustMonika97899/status/2099105197578666371": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:12",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260913115733if_/https://twitter.com/JustMonika97899/status/2099105197578666371",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20260913120133if_/https://twitter.com/JustMonika97899/status/2099106205881024723": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:12",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260913120133if_/https://twitter.com/JustMonika97899/status/2099106205881024723",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20260914224653if_/https://twitter.com/JustMonika97899/status/2099630995180048652": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:13",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260914224653if_/https://twitter.com/JustMonika97899/status/2099630995180048652",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20260915172734if_/https://twitter.com/JustMonika97899/status/2099913023926554807": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:13",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260915172734if_/https://twitter.com/JustMonika97899/status/2099913023926554807",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20260908023117if_/https://twitter.com/JustMonika97899/status/2097150754243178922": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:13"
+    },
+    "https://web.archive.org/web/20260927063908if_/https://twitter.com/JustMonika97899/status/2104098495879909437": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:16"
+    },
+    "https://web.archive.org/web/20260922050926if_/https://twitter.com/JustMonika97899/status/2102263983722160554": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:17"
+    },
+    "https://web.archive.org/web/20260915172845if_/https://twitter.com/JustMonika97899/status/2099913322619703369": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:17",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260915172845if_/https://twitter.com/JustMonika97899/status/2099913322619703369",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20260929033955if_/https://twitter.com/JustMonika97899/status/2104778169966563705": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:20"
+    },
+    "https://web.archive.org/web/20261009010705if_/https://twitter.com/JustMonika97899/status/2108363588884922848": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:20"
+    },
+    "https://web.archive.org/web/20260927105937if_/https://twitter.com/JustMonika97899/status/2104164047440826616": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:22"
+    },
+    "https://web.archive.org/web/20260929060404if_/https://twitter.com/JustMonika97899/status/2104814447319712248": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:24",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260929060404if_/https://twitter.com/JustMonika97899/status/2104814447319712248",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20260929143055if_/https://twitter.com/JustMonika97899/status/2104942001674395693": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:24",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20260929143055if_/https://twitter.com/JustMonika97899/status/2104942001674395693",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20260927105746if_/https://twitter.com/JustMonika97899/status/2104163584775483859": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:25"
+    },
+    "https://web.archive.org/web/20260929171232if_/https://twitter.com/JustMonika97899/status/2104982672879821083": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:26"
+    },
+    "https://web.archive.org/web/20261009115402if_/https://twitter.com/JustMonika97899/status/2108526399854391445": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:27"
+    },
+    "https://web.archive.org/web/20261009040200if_/https://twitter.com/JustMonika97899/status/2108407608973684775": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:28"
+    },
+    "https://web.archive.org/web/20261009130139if_/https://twitter.com/JustMonika97899/status/2108543413083873724": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:28"
+    },
+    "https://web.archive.org/web/20261009054717if_/https://twitter.com/JustMonika97899/status/2108434103062438241": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:29",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261009054717if_/https://twitter.com/JustMonika97899/status/2108434103062438241",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261009053926if_/https://twitter.com/JustMonika97899/status/2108432127151018451": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:30"
+    },
+    "https://web.archive.org/web/20261009133322if_/https://twitter.com/JustMonika97899/status/2108551395335159959": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:31"
+    },
+    "https://web.archive.org/web/20261009054826if_/https://twitter.com/JustMonika97899/status/2108434391278162220": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:32",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261009054826if_/https://twitter.com/JustMonika97899/status/2108434391278162220",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261009144852if_/https://twitter.com/JustMonika97899/status/2108570395649659220": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:32"
+    },
+    "https://web.archive.org/web/20261009222516if_/https://twitter.com/JustMonika97899/status/2108685254060064931": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:34"
+    },
+    "https://web.archive.org/web/20261009222736if_/https://twitter.com/JustMonika97899/status/2108685842156077383": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:34"
+    },
+    "https://web.archive.org/web/20261009165926if_/https://twitter.com/JustMonika97899/status/2108603256092131822": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:34"
+    },
+    "https://web.archive.org/web/20261009144734if_/https://twitter.com/JustMonika97899/status/2108570067684504038": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:35",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261009144734if_/https://twitter.com/JustMonika97899/status/2108570067684504038",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261030152103if_/https://twitter.com/JustMonika97899/status/2116188640586174778": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:41"
+    },
+    "https://web.archive.org/web/20261012061630if_/https://twitter.com/JustMonika97899/status/2109528619605471433": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:41",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261012061630if_/https://twitter.com/JustMonika97899/status/2109528619605471433",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261012132840if_/https://twitter.com/JustMonika97899/status/2109637378994573776": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:42",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261012132840if_/https://twitter.com/JustMonika97899/status/2109637378994573776",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261010085948if_/https://twitter.com/JustMonika97899/status/2108844937416781902": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:42"
+    },
+    "https://web.archive.org/web/20261010101611if_/https://twitter.com/JustMonika97899/status/2108864160478204072": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:43"
+    },
+    "https://web.archive.org/web/20261111181958if_/https://twitter.com/JustMonika97899/status/2120582319312708034": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:43"
+    },
+    "https://web.archive.org/web/20261015015354if_/https://twitter.com/JustMonika97899/status/2110549696976699567": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:43",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261015015354if_/https://twitter.com/JustMonika97899/status/2110549696976699567",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261111182558if_/https://twitter.com/JustMonika97899/status/2120583828884631659": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:47",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261111182558if_/https://twitter.com/JustMonika97899/status/2120583828884631659",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261111110121if_/https://twitter.com/JustMonika97899/status/2120471941299786024": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:47"
+    },
+    "https://web.archive.org/web/20261108055801if_/https://twitter.com/JustMonika97899/status/2119308437691744665": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:47"
+    },
+    "https://web.archive.org/web/20261114064440if_/https://twitter.com/JustMonika97899/status/2121494504675192846": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:48"
+    },
+    "https://web.archive.org/web/20261116125728if_/https://twitter.com/JustMonika97899/status/2122313102184378803": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:50"
+    },
+    "https://web.archive.org/web/20261116125547if_/https://twitter.com/JustMonika97899/status/2122312678979072479": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:51"
+    },
+    "https://web.archive.org/web/20261116021317if_/https://twitter.com/JustMonika97899/status/2122150987930784168": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:52"
+    },
+    "https://web.archive.org/web/20261111185953if_/https://twitter.com/JustMonika97899/status/2120592364586860567": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:52",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261111185953if_/https://twitter.com/JustMonika97899/status/2120592364586860567",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261115233326if_/https://twitter.com/JustMonika97899/status/2122110758234607654": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:54",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261115233326if_/https://twitter.com/JustMonika97899/status/2122110758234607654",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261116095225if_/https://twitter.com/JustMonika97899/status/2122266530130034692": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:54",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261116095225if_/https://twitter.com/JustMonika97899/status/2122266530130034692",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261120183708if_/https://twitter.com/JustMonika97899/status/2123848132383678535": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:58"
+    },
+    "https://web.archive.org/web/20261118183526if_/https://twitter.com/JustMonika97899/status/2123122928963452939": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:59",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261118183526if_/https://twitter.com/JustMonika97899/status/2123122928963452939",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261120164341if_/https://twitter.com/JustMonika97899/status/2123819579499741622": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:59",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261120164341if_/https://twitter.com/JustMonika97899/status/2123819579499741622",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261122235758if_/https://twitter.com/JustMonika97899/status/2124653647971913731": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:08:59"
+    },
+    "https://web.archive.org/web/20261120170015if_/https://twitter.com/JustMonika97899/status/2123823750680592559": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:08:59",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261120170015if_/https://twitter.com/JustMonika97899/status/2123823750680592559",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261122235838if_/https://twitter.com/JustMonika97899/status/2124653816104857619": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:01"
+    },
+    "https://web.archive.org/web/20261123000403if_/https://twitter.com/JustMonika97899/status/2124655177542312078": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:02"
+    },
+    "https://web.archive.org/web/20261118131050if_/https://twitter.com/JustMonika97899/status/2123041239847317546": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:02"
+    },
+    "https://web.archive.org/web/20261122235931if_/https://twitter.com/JustMonika97899/status/2124654039908639105": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:04",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261122235931if_/https://twitter.com/JustMonika97899/status/2124654039908639105",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261123000223if_/https://twitter.com/JustMonika97899/status/2124654760087425313": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:05",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261123000223if_/https://twitter.com/JustMonika97899/status/2124654760087425313",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261123111903if_/https://twitter.com/JustMonika97899/status/2124825050306253216": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:05"
+    },
+    "https://web.archive.org/web/20261123192237if_/https://twitter.com/JustMonika97899/status/2124946742148022286": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:06"
+    },
+    "https://web.archive.org/web/20261123194100if_/https://twitter.com/JustMonika97899/status/2124951368008138800": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:10"
+    },
+    "https://web.archive.org/web/20261123051454if_/https://twitter.com/JustMonika97899/status/2124733407146176962": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:10",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261123051454if_/https://twitter.com/JustMonika97899/status/2124733407146176962",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261123000503if_/https://twitter.com/JustMonika97899/status/2124655428948869503": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:10"
+    },
+    "https://web.archive.org/web/20261123203956if_/https://twitter.com/JustMonika97899/status/2124966200186958198": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:12"
+    },
+    "https://web.archive.org/web/20261123193817if_/https://twitter.com/JustMonika97899/status/2124950684290396556": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:13",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261123193817if_/https://twitter.com/JustMonika97899/status/2124950684290396556",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261123112209if_/https://twitter.com/JustMonika97899/status/2124825830484480060": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:13"
+    },
+    "https://web.archive.org/web/20261123194107if_/https://twitter.com/JustMonika97899/status/2124951399339561147": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:15",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261123194107if_/https://twitter.com/JustMonika97899/status/2124951399339561147",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261123193650if_/https://twitter.com/JustMonika97899/status/2124950320505823602": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:15"
+    },
+    "https://web.archive.org/web/20261123203837if_/https://twitter.com/JustMonika97899/status/2124965868211970546": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:16",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261123203837if_/https://twitter.com/JustMonika97899/status/2124965868211970546",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261123205610if_/https://twitter.com/JustMonika97899/status/2124970283199311923": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:17"
+    },
+    "https://web.archive.org/web/20261123204324if_/https://twitter.com/JustMonika97899/status/2124967072665116956": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:17",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261123204324if_/https://twitter.com/JustMonika97899/status/2124967072665116956",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261123205726if_/https://twitter.com/JustMonika97899/status/2124970601324622247": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:18"
+    },
+    "https://web.archive.org/web/20261123211552if_/https://twitter.com/JustMonika97899/status/2124975242150072786": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:20"
+    },
+    "https://web.archive.org/web/20261123205708if_/https://twitter.com/JustMonika97899/status/2124970527957909715": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:22",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261123205708if_/https://twitter.com/JustMonika97899/status/2124970527957909715",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261123205621if_/https://twitter.com/JustMonika97899/status/2124970332150993305": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:22",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261123205621if_/https://twitter.com/JustMonika97899/status/2124970332150993305",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261123211436if_/https://twitter.com/JustMonika97899/status/2124974921931710900": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:22"
+    },
+    "https://web.archive.org/web/20261213144550if_/https://twitter.com/JustMonika97899/status/2132124842849955926": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:25"
+    },
+    "https://web.archive.org/web/20261216180659if_/https://twitter.com/JustMonika97899/status/2133262630215397777": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:25"
+    },
+    "https://web.archive.org/web/20261209194311if_/https://twitter.com/JustMonika97899/status/2130750122640511163": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:25"
+    },
+    "https://web.archive.org/web/20261128005240if_/https://twitter.com/JustMonika97899/status/2126479351789375848": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:27"
+    },
+    "https://web.archive.org/web/20261216181159if_/https://twitter.com/JustMonika97899/status/2133263887759999161": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:28"
+    },
+    "https://web.archive.org/web/20261205182049if_/https://twitter.com/JustMonika97899/status/2129279845163274369": {
+      "status": "failed",
+      "last_updated": "2026-12-19T18:09:28",
+      "last_reason": "HTML 下载失败：HTTPError: 503 Server Error: Service Unavailable for url: https://web.archive.org/web/20261205182049if_/https://twitter.com/JustMonika97899/status/2129279845163274369",
+      "miss_count": 1
+    },
+    "https://web.archive.org/web/20261124142247if_/https://twitter.com/JustMonika97899/status/2125233672689447010": {
+      "status": "done",
+      "last_updated": "2026-12-19T18:09:29"
     }
   },
   "images": {
@@ -2433,9 +2865,9 @@
       "referenced_by": [
         "20251010101959_twitter_com_JustMonika97899_status_1976593545625751973.json"
       ],
-      "last_updated": "2026-10-20T18:33:28",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251010101959/https://pbs.twimg.com/media/G25FWIbbQAA8yJM.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32951d2cf0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:09:46",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251010101959/https://pbs.twimg.com/media/G25FWIbbQAA8yJM.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HBc4fV4b0AA2VRQ.jpg": {
       "status": "done",
@@ -2491,36 +2923,36 @@
       "referenced_by": [
         "20260218194956_twitter_com_JustMonika97899_status_2024209788419395832.json"
       ],
-      "last_updated": "2026-10-20T18:33:32",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260218194956/https://pbs.twimg.com/media/HAfQ3tZbUAA6i3B.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329402c260>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:09:49",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260218194956/https://pbs.twimg.com/media/HAfQ3tZbUAA6i3B.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HAfQ3tdbcAAufI4.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260218194956_twitter_com_JustMonika97899_status_2024209788419395832.json"
       ],
-      "last_updated": "2026-10-20T18:33:35",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260218194956/https://pbs.twimg.com/media/HAfQ3tdbcAAufI4.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405e150>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:09:52",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260218194956/https://pbs.twimg.com/media/HAfQ3tdbcAAufI4.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HAfQ3njbAAEs1_W.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260218194956_twitter_com_JustMonika97899_status_2024209788419395832.json"
       ],
-      "last_updated": "2026-10-20T18:33:39",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260218194956/https://pbs.twimg.com/media/HAfQ3njbAAEs1_W.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329402fb00>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:09:55",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260218194956/https://pbs.twimg.com/media/HAfQ3njbAAEs1_W.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HAfQ3tiaQAAz-yg.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260218194956_twitter_com_JustMonika97899_status_2024209788419395832.json"
       ],
-      "last_updated": "2026-10-20T18:33:43",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260218194956/https://pbs.twimg.com/media/HAfQ3tiaQAAz-yg.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405d310>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:09:58",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260218194956/https://pbs.twimg.com/media/HAfQ3tiaQAAz-yg.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HBdzrFcagAAApx_.jpg": {
       "status": "done",
@@ -2568,27 +3000,27 @@
       "referenced_by": [
         "20260227184201_twitter_com_JustMonika97899_status_2027454187261636979.json"
       ],
-      "last_updated": "2026-10-20T18:33:47",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260227184201/https://pbs.twimg.com/media/HCKDIN8bUAA2u20.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32951d2540>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:01",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260227184201/https://pbs.twimg.com/media/HCKDIN8bUAA2u20.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCHF2Q8aAAAK7An.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260227190633_twitter_com_JustMonika97899_status_2027460363210658203.json"
       ],
-      "last_updated": "2026-10-20T18:33:50",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260227190633/https://pbs.twimg.com/media/HCHF2Q8aAAAK7An.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329402ec00>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:04",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260227190633/https://pbs.twimg.com/media/HCHF2Q8aAAAK7An.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCNQ1UabEAAYQPI.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260228012721_twitter_com_JustMonika97899_status_2027556192504213534.json"
       ],
-      "last_updated": "2026-10-20T18:33:54",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228012721/https://pbs.twimg.com/media/HCNQ1UabEAAYQPI.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405d010>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:06",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228012721/https://pbs.twimg.com/media/HCNQ1UabEAAYQPI.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCNjfg8aQAAtbGS.jpg": {
       "status": "failed",
@@ -2596,45 +3028,45 @@
         "20260228023645_twitter_com_JustMonika97899_status_2027573659762827308.json",
         "20260228225341_twitter_com_JustMonika97899_status_2027879911491551310.json"
       ],
-      "last_updated": "2026-10-20T18:33:58",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228023645/https://pbs.twimg.com/media/HCNjfg8aQAAtbGS.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32940ad280>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 27
+      "last_updated": "2026-12-19T18:10:09",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228023645/https://pbs.twimg.com/media/HCNjfg8aQAAtbGS.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 30
     },
     "https://pbs.twimg.com/media/HCNvPiNaYAApi5f.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260228034305_twitter_com_JustMonika97899_status_2027590354208514336.json"
       ],
-      "last_updated": "2026-10-20T18:34:02",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228034305/https://pbs.twimg.com/media/HCNvPiNaYAApi5f.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329407c560>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:12",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228034305/https://pbs.twimg.com/media/HCNvPiNaYAApi5f.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HBEeU6UakAAdH5V.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260228083749_twitter_com_JustMonika97899_status_2027664526423036310.json"
       ],
-      "last_updated": "2026-10-20T18:34:05",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228083749/https://pbs.twimg.com/media/HBEeU6UakAAdH5V.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329407c950>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:14",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228083749/https://pbs.twimg.com/media/HBEeU6UakAAdH5V.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCOq6TSaQAA2A6F.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260228083800_twitter_com_JustMonika97899_status_2027664568907141359.json"
       ],
-      "last_updated": "2026-10-20T18:34:08",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228083800/https://pbs.twimg.com/media/HCOq6TSaQAA2A6F.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329407da00>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:17",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228083800/https://pbs.twimg.com/media/HCOq6TSaQAA2A6F.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCOhpEsbEAMuPq3.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260228083849_twitter_com_JustMonika97899_status_2027664778089652502.json"
       ],
-      "last_updated": "2026-10-20T18:34:12",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228083849/https://pbs.twimg.com/media/HCOhpEsbEAMuPq3.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405eb10>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:19",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228083849/https://pbs.twimg.com/media/HCOhpEsbEAMuPq3.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCGKDJgaAAAc67J.jpg": {
       "status": "done",
@@ -2648,27 +3080,27 @@
       "referenced_by": [
         "20260228105447_twitter_com_JustMonika97899_status_2027698992642199748.json"
       ],
-      "last_updated": "2026-10-20T18:34:15",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228105447/https://pbs.twimg.com/media/HCPPgHqbwAAWRIS.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32951d2ff0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 17
+      "last_updated": "2026-12-19T18:10:23",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228105447/https://pbs.twimg.com/media/HCPPgHqbwAAWRIS.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 19
     },
     "https://pbs.twimg.com/media/HCPPgiGbAAAm3ej.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260228105447_twitter_com_JustMonika97899_status_2027698992642199748.json"
       ],
-      "last_updated": "2026-10-20T18:34:20",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228105447/https://pbs.twimg.com/media/HCPPgiGbAAAm3ej.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405f710>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:26",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228105447/https://pbs.twimg.com/media/HCPPgiGbAAAm3ej.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCPH-7aa0AA1ury.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260228105648_twitter_com_JustMonika97899_status_2027699499951620530.json"
       ],
-      "last_updated": "2026-10-20T18:34:23",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228105648/https://pbs.twimg.com/media/HCPH-7aa0AA1ury.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405f020>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:28",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228105648/https://pbs.twimg.com/media/HCPH-7aa0AA1ury.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCHHYDZXMAAFUZe.jpg": {
       "status": "done",
@@ -2696,18 +3128,18 @@
       "referenced_by": [
         "20260228175621_twitter_com_JustMonika97899_status_2027805082969116840.json"
       ],
-      "last_updated": "2026-10-20T18:34:26",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228175621/https://pbs.twimg.com/media/HCQ08gabEAAIcD9.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329407d1f0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:31",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228175621/https://pbs.twimg.com/media/HCQ08gabEAAIcD9.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCQ91r0bEAAL1ni.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260228184201_twitter_com_JustMonika97899_status_2027816574682599520.json"
       ],
-      "last_updated": "2026-10-20T18:34:29",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228184201/https://pbs.twimg.com/media/HCQ91r0bEAAL1ni.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329402db20>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:33",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228184201/https://pbs.twimg.com/media/HCQ91r0bEAAL1ni.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCREoDsaAAAsjmC.jpg": {
       "status": "failed",
@@ -2715,16 +3147,16 @@
         "20260228192111_twitter_com_JustMonika97899_status_2027826433125716123.json",
         "20260228193351_twitter_com_JustMonika97899_status_2027829621811728468.json"
       ],
-      "last_updated": "2026-10-20T18:34:33",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228192111/https://pbs.twimg.com/media/HCREoDsaAAAsjmC.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329407f470>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 27
+      "last_updated": "2026-12-19T18:10:36",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228192111/https://pbs.twimg.com/media/HCREoDsaAAAsjmC.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 30
     },
     "https://pbs.twimg.com/media/HCRMSmyagAAK20R.jpg": {
       "status": "done",
       "referenced_by": [
         "20260228193351_twitter_com_JustMonika97899_status_2027829621811728468.json"
       ],
-      "last_updated": "2026-10-20T18:33:07"
+      "last_updated": "2026-12-19T18:09:29"
     },
     "https://pbs.twimg.com/media/HCRNYqqboAARP6h.jpg": {
       "status": "done",
@@ -2738,9 +3170,9 @@
       "referenced_by": [
         "20260228194144_twitter_com_JustMonika97899_status_2027831604585107755.json"
       ],
-      "last_updated": "2026-10-20T18:34:37",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228194144/https://pbs.twimg.com/media/HCQk9jGbEAQLRu4.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32940aef30>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:39",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260228194144/https://pbs.twimg.com/media/HCQk9jGbEAQLRu4.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCNwCvWbsAAuAjs.jpg": {
       "status": "done",
@@ -2761,9 +3193,9 @@
       "referenced_by": [
         "20260301092851_twitter_com_JustMonika97899_status_2028039753590079963.json"
       ],
-      "last_updated": "2026-10-20T18:34:39",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301092851/https://pbs.twimg.com/media/HCT_EB_aYAEhzkE.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f3295815b80>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:41",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301092851/https://pbs.twimg.com/media/HCT_EB_aYAEhzkE.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCFIINxagAA3Yag.jpg": {
       "status": "done",
@@ -2771,7 +3203,7 @@
         "20260301093612_twitter_com_JustMonika97899_status_2028041604624429158.json",
         "20260301093640_twitter_com_JustMonika97899_status_2028041721561612333.json"
       ],
-      "last_updated": "2026-10-20T18:33:07",
+      "last_updated": "2026-12-19T18:09:29",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093640/https://pbs.twimg.com/media/HCFIINxagAA3Yag.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f1e9cb788c0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
       "miss_count": 2
     },
@@ -2781,7 +3213,7 @@
         "20260301093612_twitter_com_JustMonika97899_status_2028041604624429158.json",
         "20260301093640_twitter_com_JustMonika97899_status_2028041721561612333.json"
       ],
-      "last_updated": "2026-10-20T18:33:07",
+      "last_updated": "2026-12-19T18:09:30",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093640/https://pbs.twimg.com/media/HCFIIOUaUAEO2w0.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f1e9cee1100>: Failed to establish a new connection: [Errno 111] Connection refused'))",
       "miss_count": 2
     },
@@ -2791,9 +3223,9 @@
         "20260301093612_twitter_com_JustMonika97899_status_2028041604624429158.json",
         "20260301093640_twitter_com_JustMonika97899_status_2028041721561612333.json"
       ],
-      "last_updated": "2026-10-20T18:34:43",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093612/https://pbs.twimg.com/media/HCFIINuaAAA_cW8.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32940ac590>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 27
+      "last_updated": "2026-12-19T18:10:45",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093612/https://pbs.twimg.com/media/HCFIINuaAAA_cW8.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 30
     },
     "https://pbs.twimg.com/media/HCFIINubYAAoBZB.jpg": {
       "status": "failed",
@@ -2801,36 +3233,36 @@
         "20260301093612_twitter_com_JustMonika97899_status_2028041604624429158.json",
         "20260301093640_twitter_com_JustMonika97899_status_2028041721561612333.json"
       ],
-      "last_updated": "2026-10-20T18:34:47",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093612/https://pbs.twimg.com/media/HCFIINubYAAoBZB.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32940af770>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 27
+      "last_updated": "2026-12-19T18:10:48",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093612/https://pbs.twimg.com/media/HCFIINubYAAoBZB.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 30
     },
     "https://pbs.twimg.com/media/HCTEa9nbEAUkBJP.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260301093903_twitter_com_JustMonika97899_status_2028042323393937728.json"
       ],
-      "last_updated": "2026-10-20T18:34:51",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093903/https://pbs.twimg.com/media/HCTEa9nbEAUkBJP.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329402e720>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:51",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093903/https://pbs.twimg.com/media/HCTEa9nbEAUkBJP.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCTEa9maAAAxgix.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260301093903_twitter_com_JustMonika97899_status_2028042323393937728.json"
       ],
-      "last_updated": "2026-10-20T18:34:55",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093903/https://pbs.twimg.com/media/HCTEa9maAAAxgix.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32951d2090>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:54",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093903/https://pbs.twimg.com/media/HCTEa9maAAAxgix.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCTEa9hboAAX8Nh.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260301093903_twitter_com_JustMonika97899_status_2028042323393937728.json"
       ],
-      "last_updated": "2026-10-20T18:34:59",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093903/https://pbs.twimg.com/media/HCTEa9hboAAX8Nh.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32940aeff0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:10:57",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260301093903/https://pbs.twimg.com/media/HCTEa9hboAAX8Nh.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCUgagXbcAE42pC.jpg": {
       "status": "done",
@@ -2886,7 +3318,7 @@
       "referenced_by": [
         "20260302093007_twitter_com_JustMonika97899_status_2028402461124473282.json"
       ],
-      "last_updated": "2026-10-20T18:33:07"
+      "last_updated": "2026-12-19T18:09:29"
     },
     "https://pbs.twimg.com/media/HCaCpYfaYAAW2NX.jpg": {
       "status": "done",
@@ -2908,9 +3340,9 @@
       "referenced_by": [
         "20260303111844_twitter_com_JustMonika97899_status_2028792185882321140.json"
       ],
-      "last_updated": "2026-10-20T18:35:03",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260303111844/https://pbs.twimg.com/media/HCeo_rAaUAAyNy1.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329402c830>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:05",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260303111844/https://pbs.twimg.com/media/HCeo_rAaUAAyNy1.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HCyw6LqaEAAvTdq.jpg": {
       "status": "done",
@@ -2931,18 +3363,18 @@
       "referenced_by": [
         "20260311131431_twitter_com_JustMonika97899_status_2031720424388890702.json"
       ],
-      "last_updated": "2026-10-20T18:35:06",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260311131431/https://pbs.twimg.com/media/HDIe9N5aYAAMk7B.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32940ac3b0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:08",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260311131431/https://pbs.twimg.com/media/HDIe9N5aYAAMk7B.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HDIecwYb0AAPR1C.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260311132409_twitter_com_JustMonika97899_status_2031722847383765207.json"
       ],
-      "last_updated": "2026-10-20T18:35:10",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260311132409/https://pbs.twimg.com/media/HDIecwYb0AAPR1C.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32940afa40>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:11",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260311132409/https://pbs.twimg.com/media/HDIecwYb0AAPR1C.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HDIz3nLbYAArY3i.jpg": {
       "status": "done",
@@ -2983,27 +3415,27 @@
       "referenced_by": [
         "20260321161612_twitter_com_JustMonika97899_status_2035390025391841283.json"
       ],
-      "last_updated": "2026-10-20T18:35:14",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260321161612/https://pbs.twimg.com/media/HD8iQIJaAAAa2l_.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32951d1d60>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:14",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260321161612/https://pbs.twimg.com/media/HD8iQIJaAAAa2l_.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HD-gJKpaQAA2Ch-.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260322040116_twitter_com_JustMonika97899_status_2035567463061176739.json"
       ],
-      "last_updated": "2026-10-20T18:35:17",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260322040116/https://pbs.twimg.com/media/HD-gJKpaQAA2Ch-.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405deb0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:17",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260322040116/https://pbs.twimg.com/media/HD-gJKpaQAA2Ch-.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HD-gJVSbkAA-SIM.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260322040116_twitter_com_JustMonika97899_status_2035567463061176739.json"
       ],
-      "last_updated": "2026-10-20T18:35:21",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260322040116/https://pbs.twimg.com/media/HD-gJVSbkAA-SIM.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32940e2b70>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:21",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260322040116/https://pbs.twimg.com/media/HD-gJVSbkAA-SIM.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HFJ81hGaEAAOLMe.jpg": {
       "status": "done",
@@ -3031,18 +3463,18 @@
       "referenced_by": [
         "20260410170656_twitter_com_JustMonika97899_status_2042650550161019292.json"
       ],
-      "last_updated": "2026-10-20T18:35:25",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260410170656/https://pbs.twimg.com/media/HFdUK9xbMAE78Db.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405fce0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:23",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260410170656/https://pbs.twimg.com/media/HFdUK9xbMAE78Db.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HFiGotEakAEZ9RN.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260410171033_twitter_com_JustMonika97899_status_2042651460958326922.json"
       ],
-      "last_updated": "2026-10-20T18:35:28",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260410171033/https://pbs.twimg.com/media/HFiGotEakAEZ9RN.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405f950>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:26",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260410171033/https://pbs.twimg.com/media/HFiGotEakAEZ9RN.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HGPSpRdbUAAn_O-.jpg": {
       "status": "done",
@@ -3056,27 +3488,27 @@
       "referenced_by": [
         "20260419090209_twitter_com_JustMonika97899_status_2045790042128539740.json"
       ],
-      "last_updated": "2026-10-20T18:35:31",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260419090209/https://pbs.twimg.com/media/HGPZXh1bYAAEqI7.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329407d760>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:29",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260419090209/https://pbs.twimg.com/media/HGPZXh1bYAAEqI7.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HGR9_6FaEAAf95O.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260420002636_twitter_com_JustMonika97899_status_2046022686737068397.json"
       ],
-      "last_updated": "2026-10-20T18:35:35",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260420002636/https://pbs.twimg.com/media/HGR9_6FaEAAf95O.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405f5f0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:32",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260420002636/https://pbs.twimg.com/media/HGR9_6FaEAAf95O.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HGgI_qzaQAAJR9p.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260422133543_twitter_com_JustMonika97899_status_2046946049491877937.json"
       ],
-      "last_updated": "2026-10-20T18:35:39",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260422133543/https://pbs.twimg.com/media/HGgI_qzaQAAJR9p.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329407ffe0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:35",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260422133543/https://pbs.twimg.com/media/HGgI_qzaQAAJR9p.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HI25EnEbEAENAsj.jpg": {
       "status": "done",
@@ -3106,18 +3538,18 @@
       "referenced_by": [
         "20260523053851_twitter_com_JustMonika97899_status_2058060065698156602.json"
       ],
-      "last_updated": "2026-10-20T18:35:42",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260523053851/https://pbs.twimg.com/media/HI-yMFzbsAElnIu.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329407f1a0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:40",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260523053851if_/https://pbs.twimg.com/media/HI-yMFzbsAElnIu.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f900ac01450>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HI-yMF1bAAADj1_.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260523053851_twitter_com_JustMonika97899_status_2058060065698156602.json"
       ],
-      "last_updated": "2026-10-20T18:35:45",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260523053851/https://pbs.twimg.com/media/HI-yMF1bAAADj1_.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32951d22d0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:45",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260523053851if_/https://pbs.twimg.com/media/HI-yMF1bAAADj1_.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f900ad13890>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HI_jx1jbIAA05qN.jpg": {
       "status": "failed_all",
@@ -3396,18 +3828,18 @@
       "referenced_by": [
         "20260612155643_twitter_com_JustMonika97899_status_2065463315913154727.json"
       ],
-      "last_updated": "2026-10-20T18:35:49",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260612155643/https://pbs.twimg.com/media/HKn_75EbIAA4yjQ.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f32940ac290>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:50",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260612155643im_/https://pbs.twimg.com/media/HKn_75EbIAA4yjQ.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f900ad12ad0>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HKoA1q1awAAm-PG.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260612160040_twitter_com_JustMonika97899_status_2065464308155441547.json"
       ],
-      "last_updated": "2026-10-20T18:35:53",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260612160040/https://pbs.twimg.com/media/HKoA1q1awAAm-PG.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405df40>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:55",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260612160040im_/https://pbs.twimg.com/media/HKoA1q1awAAm-PG.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f900ad11950>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HKoA9hUbYAAmyPl.jpg": {
       "status": "done",
@@ -3442,9 +3874,9 @@
       "referenced_by": [
         "20260613071824_twitter_com_JustMonika97899_status_2065695264560894330.json"
       ],
-      "last_updated": "2026-10-20T18:35:56",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260613071824/https://pbs.twimg.com/media/HKrS5NIasAAV7h1.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f3295815f70>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 18
+      "last_updated": "2026-12-19T18:11:59",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260613071824im_/https://pbs.twimg.com/media/HKrS5NIasAAV7h1.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f900ad11310>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 20
     },
     "https://pbs.twimg.com/media/HKrbgMwa8AA1PGq.jpg": {
       "status": "done",
@@ -3557,7 +3989,7 @@
         "20260616075948_twitter_com_JustMonika97899_status_2066792847496609801.json",
         "20260616080000_twitter_com_JustMonika97899_status_2066792897715077239.json"
       ],
-      "last_updated": "2026-10-20T18:33:11",
+      "last_updated": "2026-12-19T18:09:35",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260616075948/https://pbs.twimg.com/media/HK36ojqbMAABegv.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f1e9cd427e0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
       "miss_count": 1
     },
@@ -3620,7 +4052,7 @@
       "referenced_by": [
         "20260616171954_twitter_com_JustMonika97899_status_2066933802405122466.json"
       ],
-      "last_updated": "2026-10-20T18:33:11"
+      "last_updated": "2026-12-19T18:09:35"
     },
     "https://pbs.twimg.com/media/HLgMwfNaoAAKISf.jpg": {
       "status": "done",
@@ -3816,9 +4248,9 @@
       "referenced_by": [
         "20260828214420_twitter_com_JustMonika97899_status_2093454659608510640.json"
       ],
-      "last_updated": "2026-10-20T18:36:00",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260828214420/https://pbs.twimg.com/media/HQz0brJbwAAub_m.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f329405e7b0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-19T18:12:03",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260828214420im_/https://pbs.twimg.com/media/HQz0brJbwAAub_m.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f900ad10550>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/media/HQt1gj4aYAAUvtv.jpg": {
       "status": "done",
@@ -3833,6 +4265,152 @@
         "20260904050533_twitter_com_JustMonika97899_status_2095740026449801376.json"
       ],
       "last_updated": "2026-09-08T07:20:59"
+    },
+    "https://pbs.twimg.com/media/HRqDuwVaIAASKYD.jpg": {
+      "status": "failed",
+      "referenced_by": [
+        "20260908023117_twitter_com_JustMonika97899_status_2097150754243178922.json"
+      ],
+      "last_updated": "2026-12-19T18:12:07",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260908023117im_/https://pbs.twimg.com/media/HRqDuwVaIAASKYD.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f900ad53250>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 2
+    },
+    "https://pbs.twimg.com/media/HRwQyUNb0AAzBUS.jpg": {
+      "status": "failed",
+      "referenced_by": [
+        "20260909120314_twitter_com_JustMonika97899_status_2097657078722732319.json"
+      ],
+      "last_updated": "2026-12-19T18:12:12",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909120314im_/https://pbs.twimg.com/media/HRwQyUNb0AAzBUS.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f900ad50910>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 2
+    },
+    "https://pbs.twimg.com/media/HTL3hE7bYAAd96E.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20260927105937_twitter_com_JustMonika97899_status_2104164047440826616.json"
+      ],
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "https://pbs.twimg.com/media/HT0LchtboAAZsjw.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261009040200_twitter_com_JustMonika97899_status_2108407608973684775.json"
+      ],
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "https://pbs.twimg.com/media/HT9a2CcaoAA21HX.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261009053926_twitter_com_JustMonika97899_status_2108432127151018451.json"
+      ],
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "https://pbs.twimg.com/media/HUMPx-HacAAImXK.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261009144852_twitter_com_JustMonika97899_status_2108570395649659220.json"
+      ],
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "https://pbs.twimg.com/media/HUKZXLhagAAeZvH.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261010085948_twitter_com_JustMonika97899_status_2108844937416781902.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HUKZX1sa0AESGK9.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261010085948_twitter_com_JustMonika97899_status_2108844937416781902.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HWgQpIKaQAARFFN.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261108055801_twitter_com_JustMonika97899_status_2119308437691744665.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HW8b9BJa8AA7Nru.jpg": {
+      "status": "failed",
+      "referenced_by": [
+        "20261114064440_twitter_com_JustMonika97899_status_2121494504675192846.json"
+      ],
+      "last_updated": "2026-12-19T18:12:16",
+      "last_reason": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261114064440im_/https://pbs.twimg.com/media/HW8b9BJa8AA7Nru.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f900ad51f90>, 'Connection to web.archive.org timed out. (connect timeout=3)'))",
+      "miss_count": 2
+    },
+    "https://pbs.twimg.com/media/HXG6SRPb0AABBnh.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261118131050_twitter_com_JustMonika97899_status_2123041239847317546.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HXxJOOubAAAz-5P.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261122235758_twitter_com_JustMonika97899_status_2124653647971913731.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HXzlzdyakAAKffg.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261123112209_twitter_com_JustMonika97899_status_2124825830484480060.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HX1lfAxbwAAz9JX.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261123203956_twitter_com_JustMonika97899_status_2124966200186958198.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HZFyug2aYAApSmb.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261209194311_twitter_com_JustMonika97899_status_2130750122640511163.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HZFyug4aAAEQFmg.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261209194311_twitter_com_JustMonika97899_status_2130750122640511163.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HZFyuhAbQAAdp3e.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261209194311_twitter_com_JustMonika97899_status_2130750122640511163.json"
+      ],
+      "last_updated": "2026-12-19T18:09:38"
+    },
+    "https://pbs.twimg.com/media/HZFyug4agAAE4Fx.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261209194311_twitter_com_JustMonika97899_status_2130750122640511163.json"
+      ],
+      "last_updated": "2026-12-19T18:09:38"
+    },
+    "https://pbs.twimg.com/media/HZaUn-CaoAA1dJf.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261213144550_twitter_com_JustMonika97899_status_2132124842849955926.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "https://pbs.twimg.com/media/HZo1mkrasAAet-c.jpg": {
+      "status": "done",
+      "referenced_by": [
+        "20261216180659_twitter_com_JustMonika97899_status_2133262630215397777.json"
+      ],
+      "last_updated": "2026-12-19T18:09:37"
     }
   },
   "videos": {
@@ -3881,6 +4459,24 @@
       "last_updated": "2026-07-12T18:42:13",
       "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260615204750/https://video.twimg.com/amplify_video/2066569783487926272/vid/avc1/588x1280/-N420esbMmqQ6Xa_.mp4",
       "miss_count": 2
+    },
+    "https://video.twimg.com/amplify_video/2057030005658669056/vid/avc1/720x720/R8mjoBMbXNpE6n7P.mp4": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261009130139_twitter_com_JustMonika97899_status_2108543413083873724.json"
+      ]
+    },
+    "https://video.twimg.com/amplify_video/2122144988410904576/vid/avc1/720x1280/_046womHPOS-hoUZ.mp4": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261116021317_twitter_com_JustMonika97899_status_2122150987930784168.json"
+      ]
+    },
+    "https://video.twimg.com/amplify_video/2124659776147603457/vid/avc1/1174x720/dAyGvUwzwl4JmMKW.mp4": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261123211436_twitter_com_JustMonika97899_status_2124974921931710900.json"
+      ]
     }
   },
   "avatars": {
@@ -4518,7 +5114,67 @@
         "20260828214420_twitter_com_JustMonika97899_status_2093454659608510640.json",
         "20260828221745_twitter_com_JustMonika97899_status_2093463072107364532.json",
         "20260904050533_twitter_com_JustMonika97899_status_2095740026449801376.json",
-        "20260904093455_twitter_com_JustMonika97899_status_2095807814971355635.json"
+        "20260904093455_twitter_com_JustMonika97899_status_2095807814971355635.json",
+        "20260908022824_twitter_com_JustMonika97899_status_2097150027399627048.json",
+        "20260908023117_twitter_com_JustMonika97899_status_2097150754243178922.json",
+        "20260908095004_twitter_com_JustMonika97899_status_2097261176476586383.json",
+        "20260909120314_twitter_com_JustMonika97899_status_2097657078722732319.json",
+        "20260910020905_twitter_com_JustMonika97899_status_2097869941114622305.json",
+        "20260910021354_twitter_com_JustMonika97899_status_2097871153893458053.json",
+        "20260911052631_twitter_com_JustMonika97899_status_2098282015770767814.json",
+        "20260911091719_twitter_com_JustMonika97899_status_2098340098333192672.json",
+        "20260911103110_twitter_com_JustMonika97899_status_2098358684246221127.json",
+        "20260911103113_twitter_com_JustMonika97899_status_2098358697970024502.json",
+        "20260911103737_twitter_com_JustMonika97899_status_2098360305235718606.json",
+        "20260915172602_twitter_com_JustMonika97899_status_2099912638335738003.json",
+        "20260922050926_twitter_com_JustMonika97899_status_2102263983722160554.json",
+        "20260927063908_twitter_com_JustMonika97899_status_2104098495879909437.json",
+        "20260927105746_twitter_com_JustMonika97899_status_2104163584775483859.json",
+        "20260927105937_twitter_com_JustMonika97899_status_2104164047440826616.json",
+        "20260929033955_twitter_com_JustMonika97899_status_2104778169966563705.json",
+        "20260929171232_twitter_com_JustMonika97899_status_2104982672879821083.json",
+        "20261009010705_twitter_com_JustMonika97899_status_2108363588884922848.json",
+        "20261009040200_twitter_com_JustMonika97899_status_2108407608973684775.json",
+        "20261009053926_twitter_com_JustMonika97899_status_2108432127151018451.json",
+        "20261009115402_twitter_com_JustMonika97899_status_2108526399854391445.json",
+        "20261009130139_twitter_com_JustMonika97899_status_2108543413083873724.json",
+        "20261009133322_twitter_com_JustMonika97899_status_2108551395335159959.json",
+        "20261009144852_twitter_com_JustMonika97899_status_2108570395649659220.json",
+        "20261009165926_twitter_com_JustMonika97899_status_2108603256092131822.json",
+        "20261009222516_twitter_com_JustMonika97899_status_2108685254060064931.json",
+        "20261009222736_twitter_com_JustMonika97899_status_2108685842156077383.json",
+        "20261010085948_twitter_com_JustMonika97899_status_2108844937416781902.json",
+        "20261010101611_twitter_com_JustMonika97899_status_2108864160478204072.json",
+        "20261030152103_twitter_com_JustMonika97899_status_2116188640586174778.json",
+        "20261108055801_twitter_com_JustMonika97899_status_2119308437691744665.json",
+        "20261111110121_twitter_com_JustMonika97899_status_2120471941299786024.json",
+        "20261111181958_twitter_com_JustMonika97899_status_2120582319312708034.json",
+        "20261114064440_twitter_com_JustMonika97899_status_2121494504675192846.json",
+        "20261116021317_twitter_com_JustMonika97899_status_2122150987930784168.json",
+        "20261116125547_twitter_com_JustMonika97899_status_2122312678979072479.json",
+        "20261116125728_twitter_com_JustMonika97899_status_2122313102184378803.json",
+        "20261118131050_twitter_com_JustMonika97899_status_2123041239847317546.json",
+        "20261120183708_twitter_com_JustMonika97899_status_2123848132383678535.json",
+        "20261122235758_twitter_com_JustMonika97899_status_2124653647971913731.json",
+        "20261122235838_twitter_com_JustMonika97899_status_2124653816104857619.json",
+        "20261123000403_twitter_com_JustMonika97899_status_2124655177542312078.json",
+        "20261123000503_twitter_com_JustMonika97899_status_2124655428948869503.json",
+        "20261123111903_twitter_com_JustMonika97899_status_2124825050306253216.json",
+        "20261123112209_twitter_com_JustMonika97899_status_2124825830484480060.json",
+        "20261123192237_twitter_com_JustMonika97899_status_2124946742148022286.json",
+        "20261123193650_twitter_com_JustMonika97899_status_2124950320505823602.json",
+        "20261123194100_twitter_com_JustMonika97899_status_2124951368008138800.json",
+        "20261123203956_twitter_com_JustMonika97899_status_2124966200186958198.json",
+        "20261123205610_twitter_com_JustMonika97899_status_2124970283199311923.json",
+        "20261123205726_twitter_com_JustMonika97899_status_2124970601324622247.json",
+        "20261123211436_twitter_com_JustMonika97899_status_2124974921931710900.json",
+        "20261123211552_twitter_com_JustMonika97899_status_2124975242150072786.json",
+        "20261124142247_twitter_com_JustMonika97899_status_2125233672689447010.json",
+        "20261128005240_twitter_com_JustMonika97899_status_2126479351789375848.json",
+        "20261209194311_twitter_com_JustMonika97899_status_2130750122640511163.json",
+        "20261213144550_twitter_com_JustMonika97899_status_2132124842849955926.json",
+        "20261216180659_twitter_com_JustMonika97899_status_2133262630215397777.json",
+        "20261216181159_twitter_com_JustMonika97899_status_2133263887759999161.json"
       ],
       "last_updated": "2026-07-12T18:23:45"
     },
@@ -5531,7 +6187,8 @@
       "referenced_by": [
         "20260526125053_twitter_com_JustMonika97899_status_2059255956681424942.json",
         "20260526125100_twitter_com_JustMonika97899_status_2059255983994789963.json",
-        "20260729201102_twitter_com_JustMonika97899_status_2082559545478717625.json"
+        "20260729201102_twitter_com_JustMonika97899_status_2082559545478717625.json",
+        "20261118131050_twitter_com_JustMonika97899_status_2123041239847317546.json"
       ],
       "last_updated": "2026-07-12T18:23:50"
     },
@@ -5953,7 +6610,8 @@
       "status": "done",
       "referenced_by": [
         "20260730172350_twitter_com_JustMonika97899_status_2082879854492738023.json",
-        "20260803073142_twitter_com_JustMonika97899_status_2084180394564624592.json"
+        "20260803073142_twitter_com_JustMonika97899_status_2084180394564624592.json",
+        "20261123192237_twitter_com_JustMonika97899_status_2124946742148022286.json"
       ],
       "last_updated": "2026-08-14T04:24:01"
     },
@@ -5996,7 +6654,8 @@
     "https://pbs.twimg.com/profile_images/2033143632866476032/wrBiDACv_normal.jpg": {
       "status": "done",
       "referenced_by": [
-        "20260803072207_twitter_com_JustMonika97899_status_2084177979190792587.json"
+        "20260803072207_twitter_com_JustMonika97899_status_2084177979190792587.json",
+        "20260915172602_twitter_com_JustMonika97899_status_2099912638335738003.json"
       ],
       "last_updated": "2026-08-14T04:24:01"
     },
@@ -6038,7 +6697,8 @@
         "20260821133254_twitter_com_JustMonika97899_status_2090794273407209727.json",
         "20260821133303_twitter_com_JustMonika97899_status_2090794313164923188.json",
         "20260821133500_twitter_com_JustMonika97899_status_2090794799964274957.json",
-        "20260821133758_twitter_com_JustMonika97899_status_2090795548119048478.json"
+        "20260821133758_twitter_com_JustMonika97899_status_2090795548119048478.json",
+        "20261009053926_twitter_com_JustMonika97899_status_2108432127151018451.json"
       ],
       "last_updated": "2026-08-14T04:24:01"
     },
@@ -6050,14 +6710,20 @@
         "20260819040233_twitter_com_JustMonika97899_status_2089925962469359710.json",
         "20260821225748_twitter_com_JustMonika97899_status_2090936435415437694.json",
         "20260904050533_twitter_com_JustMonika97899_status_2095740026449801376.json",
-        "20260904093455_twitter_com_JustMonika97899_status_2095807814971355635.json"
+        "20260904093455_twitter_com_JustMonika97899_status_2095807814971355635.json",
+        "20260908022824_twitter_com_JustMonika97899_status_2097150027399627048.json",
+        "20260910020905_twitter_com_JustMonika97899_status_2097869941114622305.json",
+        "20260911091719_twitter_com_JustMonika97899_status_2098340098333192672.json"
       ],
       "last_updated": "2026-09-08T07:24:17"
     },
     "https://pbs.twimg.com/profile_images/2018807810830770177/xgp8x96H_normal.jpg": {
       "status": "done",
       "referenced_by": [
-        "20260821111023_twitter_com_JustMonika97899_status_2090758405992661262.json"
+        "20260821111023_twitter_com_JustMonika97899_status_2090758405992661262.json",
+        "20260911103110_twitter_com_JustMonika97899_status_2098358684246221127.json",
+        "20260911103113_twitter_com_JustMonika97899_status_2098358697970024502.json",
+        "20260911103737_twitter_com_JustMonika97899_status_2098360305235718606.json"
       ],
       "last_updated": "2026-09-08T07:24:17"
     },
@@ -6071,7 +6737,9 @@
     "https://pbs.twimg.com/profile_images/2089105462906220544/L4uAKHSI_normal.jpg": {
       "status": "done",
       "referenced_by": [
-        "20260821212631_twitter_com_JustMonika97899_status_2090913462671311273.json"
+        "20260821212631_twitter_com_JustMonika97899_status_2090913462671311273.json",
+        "20260908023117_twitter_com_JustMonika97899_status_2097150754243178922.json",
+        "20260908095004_twitter_com_JustMonika97899_status_2097261176476586383.json"
       ],
       "last_updated": "2026-09-08T07:24:17"
     },
@@ -6116,6 +6784,176 @@
         "20260828221745_twitter_com_JustMonika97899_status_2093463072107364532.json"
       ],
       "last_updated": "2026-09-08T07:24:17"
+    },
+    "https://pbs.twimg.com/profile_images/2087781554944892928/C9ukNfyH_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20260909120314_twitter_com_JustMonika97899_status_2097657078722732319.json",
+        "20261108055801_twitter_com_JustMonika97899_status_2119308437691744665.json",
+        "20261111110121_twitter_com_JustMonika97899_status_2120471941299786024.json",
+        "20261213144550_twitter_com_JustMonika97899_status_2132124842849955926.json",
+        "20261216180659_twitter_com_JustMonika97899_status_2133262630215397777.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/1758554245819977728/X0jRqoF3_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20260910021354_twitter_com_JustMonika97899_status_2097871153893458053.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20260911052631_twitter_com_JustMonika97899_status_2098282015770767814.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2079816271148023808/1pDQllIf_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20260922050926_twitter_com_JustMonika97899_status_2102263983722160554.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2085969118986125312/0ARIqmGb_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20260922050926_twitter_com_JustMonika97899_status_2102263983722160554.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2053029804849709056/E1bIU81S_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20260922050926_twitter_com_JustMonika97899_status_2102263983722160554.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2087092802748616704/4WPyJ9kY_normal.png": {
+      "status": "unknown",
+      "referenced_by": [
+        "20260927105746_twitter_com_JustMonika97899_status_2104163584775483859.json",
+        "20260929171232_twitter_com_JustMonika97899_status_2104982672879821083.json",
+        "20261123000403_twitter_com_JustMonika97899_status_2124655177542312078.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/1993972386107117570/spXnw4pS_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20260927105937_twitter_com_JustMonika97899_status_2104164047440826616.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261009010705_twitter_com_JustMonika97899_status_2108363588884922848.json",
+        "20261216181159_twitter_com_JustMonika97899_status_2133263887759999161.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2106851410344386560/rx_hCvGd_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261009040200_twitter_com_JustMonika97899_status_2108407608973684775.json",
+        "20261009144852_twitter_com_JustMonika97899_status_2108570395649659220.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2045708311782453248/dWqKOUXc_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261009130139_twitter_com_JustMonika97899_status_2108543413083873724.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2052071943541817344/7iKMlWNi_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261009133322_twitter_com_JustMonika97899_status_2108551395335159959.json",
+        "20261009165926_twitter_com_JustMonika97899_status_2108603256092131822.json",
+        "20261010101611_twitter_com_JustMonika97899_status_2108864160478204072.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2107508884654977024/EE8L2z8H_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261009222516_twitter_com_JustMonika97899_status_2108685254060064931.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2071108595878641664/wB1cKKmg_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261010085948_twitter_com_JustMonika97899_status_2108844937416781902.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2112106427259195392/S2w-HdT2_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261030152103_twitter_com_JustMonika97899_status_2116188640586174778.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2119842740267819008/rVMFXcie_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261111181958_twitter_com_JustMonika97899_status_2120582319312708034.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2120734518873382912/Ev6EgMvx_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261114064440_twitter_com_JustMonika97899_status_2121494504675192846.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2122078248830156800/WlwqA3Yw_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261116021317_twitter_com_JustMonika97899_status_2122150987930784168.json",
+        "20261116125547_twitter_com_JustMonika97899_status_2122312678979072479.json",
+        "20261116125728_twitter_com_JustMonika97899_status_2122313102184378803.json",
+        "20261122235838_twitter_com_JustMonika97899_status_2124653816104857619.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2117895659663826944/BFrEslvv_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261120183708_twitter_com_JustMonika97899_status_2123848132383678535.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2094481389194276864/Eeh2UfEY_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261123000503_twitter_com_JustMonika97899_status_2124655428948869503.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2064736936364044289/yuYpykEm_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261123205610_twitter_com_JustMonika97899_status_2124970283199311923.json",
+        "20261123205726_twitter_com_JustMonika97899_status_2124970601324622247.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2121299220225208320/09zwOkhn_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261123211436_twitter_com_JustMonika97899_status_2124974921931710900.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2123439467398856704/AD79kJoH_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261123211552_twitter_com_JustMonika97899_status_2124975242150072786.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2059382700835041280/0P7vve9h_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261124142247_twitter_com_JustMonika97899_status_2125233672689447010.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2083296124949938176/KIY_WS6A_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261128005240_twitter_com_JustMonika97899_status_2126479351789375848.json"
+      ]
+    },
+    "https://pbs.twimg.com/profile_images/2001346646291132416/UBXRH-_A_normal.jpg": {
+      "status": "unknown",
+      "referenced_by": [
+        "20261209194311_twitter_com_JustMonika97899_status_2130750122640511163.json"
+      ]
     }
   },
   "media": {
@@ -6128,8 +6966,8 @@
           "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:29",
+      "miss_count": 17
     },
     "20251009201228_twitter_com_JustMonika97899_status_1976380263484797261.json": {
       "status": "done",
@@ -6182,8 +7020,8 @@
           "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20251010163858_twitter_com_JustMonika97899_status_1976688921145962522.json": {
       "status": "failed_all",
@@ -6194,8 +7032,8 @@
           "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:29",
+      "miss_count": 17
     },
     "20260218125413_twitter_com_JustMonika97899_status_2024105171567976692.json": {
       "status": "done",
@@ -6301,8 +7139,8 @@
           "https://pbs.twimg.com/profile_images/2005651709247524864/F4o_yPoe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:42",
+      "miss_count": 17
     },
     "20260218200544_twitter_com_JustMonika97899_status_2024213765366173830.json": {
       "status": "done",
@@ -6698,8 +7536,8 @@
           "https://pbs.twimg.com/profile_images/1989006426828943360/mqOM-NSZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:37",
+      "miss_count": 17
     },
     "20260227184759_twitter_com_JustMonika97899_status_2027455689740918970.json": {
       "status": "done",
@@ -6724,8 +7562,8 @@
           "https://pbs.twimg.com/profile_images/2013525475642019840/pScrwFXD_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:37",
+      "miss_count": 17
     },
     "20260227190747_twitter_com_JustMonika97899_status_2027460674742550726.json": {
       "status": "done",
@@ -6966,8 +7804,8 @@
           "https://pbs.twimg.com/profile_images/2026599141066027012/50v9Dmba_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:37",
+      "miss_count": 17
     },
     "20260228012928_twitter_com_JustMonika97899_status_2027556727802236989.json": {
       "status": "done",
@@ -7024,8 +7862,8 @@
           "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260228030111_twitter_com_JustMonika97899_status_2027579806133719281.json": {
       "status": "done",
@@ -7052,8 +7890,8 @@
           "https://pbs.twimg.com/profile_images/2026599141066027012/50v9Dmba_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260228071313_twitter_com_JustMonika97899_status_2027643233376080117.json": {
       "status": "done",
@@ -7100,8 +7938,8 @@
           "https://pbs.twimg.com/profile_images/2022170686165524481/835coBwT_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:37",
+      "miss_count": 17
     },
     "20260228083800_twitter_com_JustMonika97899_status_2027664568907141359.json": {
       "status": "failed",
@@ -7115,8 +7953,8 @@
           "https://pbs.twimg.com/profile_images/2022170686165524481/835coBwT_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260228083849_twitter_com_JustMonika97899_status_2027664778089652502.json": {
       "status": "failed",
@@ -7130,8 +7968,8 @@
           "https://pbs.twimg.com/profile_images/2026206544426311681/HKGJS6sK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:37",
+      "miss_count": 17
     },
     "20260228084118_twitter_com_JustMonika97899_status_2027665402051146142.json": {
       "status": "done",
@@ -7453,8 +8291,8 @@
           "https://pbs.twimg.com/profile_images/2026599141066027012/50v9Dmba_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:40",
+      "miss_count": 17
     },
     "20260228105648_twitter_com_JustMonika97899_status_2027699499951620530.json": {
       "status": "failed",
@@ -7468,8 +8306,8 @@
           "https://pbs.twimg.com/profile_images/2008710992977362944/ooE2SguW_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:38",
+      "miss_count": 17
     },
     "20260228114413_twitter_com_JustMonika97899_status_2027711435670016076.json": {
       "status": "done",
@@ -7644,8 +8482,8 @@
           "https://pbs.twimg.com/profile_images/2024476491988578304/ndqIjzWV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260228184201_twitter_com_JustMonika97899_status_2027816574682599520.json": {
       "status": "failed",
@@ -7659,8 +8497,8 @@
           "https://pbs.twimg.com/profile_images/2024476491988578304/ndqIjzWV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:39",
+      "miss_count": 17
     },
     "20260228192111_twitter_com_JustMonika97899_status_2027826433125716123.json": {
       "status": "failed",
@@ -7674,8 +8512,8 @@
           "https://pbs.twimg.com/profile_images/2024476491988578304/ndqIjzWV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260228193351_twitter_com_JustMonika97899_status_2027829621811728468.json": {
       "status": "failed",
@@ -7690,8 +8528,8 @@
           "https://pbs.twimg.com/profile_images/2024476491988578304/ndqIjzWV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260228193416_twitter_com_JustMonika97899_status_2027829727374020822.json": {
       "status": "done",
@@ -7755,8 +8593,8 @@
           "https://pbs.twimg.com/profile_images/2026206544426311681/HKGJS6sK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:38",
+      "miss_count": 17
     },
     "20260228194335_twitter_com_JustMonika97899_status_2027832071708901554.json": {
       "status": "done",
@@ -7882,8 +8720,8 @@
           "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260228225551_twitter_com_JustMonika97899_status_2027880455216005220.json": {
       "status": "done",
@@ -7954,8 +8792,8 @@
           "https://pbs.twimg.com/profile_images/2024476491988578304/ndqIjzWV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260301093612_twitter_com_JustMonika97899_status_2028041604624429158.json": {
       "status": "failed",
@@ -7972,8 +8810,8 @@
           "https://pbs.twimg.com/profile_images/2026982132573474816/V9pMqhWZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:39",
+      "miss_count": 17
     },
     "20260301093640_twitter_com_JustMonika97899_status_2028041721561612333.json": {
       "status": "failed",
@@ -7990,8 +8828,8 @@
           "https://pbs.twimg.com/profile_images/2026982132573474816/V9pMqhWZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:36",
+      "miss_count": 17
     },
     "20260301093903_twitter_com_JustMonika97899_status_2028042323393937728.json": {
       "status": "failed",
@@ -8007,8 +8845,8 @@
           "https://pbs.twimg.com/profile_images/2019104604940824578/EIm_kRRr_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:39",
+      "miss_count": 17
     },
     "20260301110038_twitter_com_JustMonika97899_status_2028062852960154049.json": {
       "status": "done",
@@ -8556,8 +9394,8 @@
           "https://pbs.twimg.com/profile_images/2004573979886178304/aiijHy_Z_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:29",
+      "miss_count": 17
     },
     "20260302093215_twitter_com_JustMonika97899_status_2028403000352587996.json": {
       "status": "done",
@@ -8889,8 +9727,8 @@
           "https://pbs.twimg.com/profile_images/1959988780779405312/ISyppMCs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260306191718_twitter_com_JustMonika97899_status_2029999782337597485.json": {
       "status": "done",
@@ -8935,8 +9773,8 @@
           "https://pbs.twimg.com/profile_images/1992894550386647040/KwmuPlW6_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:29",
+      "miss_count": 17
     },
     "20260307075928_twitter_com_JustMonika97899_status_2030191587809186153.json": {
       "status": "done",
@@ -9113,8 +9951,8 @@
           "https://pbs.twimg.com/profile_images/1992894550386647040/KwmuPlW6_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:29",
+      "miss_count": 17
     },
     "20260309030051_twitter_com_JustMonika97899_status_2030841216284434447.json": {
       "status": "done",
@@ -9302,8 +10140,8 @@
           "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260311131530_twitter_com_JustMonika97899_status_2031720670930071647.json": {
       "status": "done",
@@ -9338,8 +10176,8 @@
           "https://pbs.twimg.com/profile_images/2031715989117968384/Mar8dvTU_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:29",
+      "miss_count": 17
     },
     "20260311132409_twitter_com_JustMonika97899_status_2031722847383765207.json": {
       "status": "failed",
@@ -9353,8 +10191,8 @@
           "https://pbs.twimg.com/profile_images/2031715989117968384/Mar8dvTU_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260311132524_twitter_com_JustMonika97899_status_2031723163256783190.json": {
       "status": "done",
@@ -9497,8 +10335,8 @@
           "https://pbs.twimg.com/profile_images/2028113867411517440/lN0F3xhh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260315053709_twitter_com_JustMonika97899_status_2033054876771721598.json": {
       "status": "failed",
@@ -9519,8 +10357,8 @@
           "https://pbs.twimg.com/profile_images/1757094445064085504/WSRGdvTk_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260315053830_twitter_com_JustMonika97899_status_2033055215776387210.json": {
       "status": "done",
@@ -9583,8 +10421,8 @@
           "https://pbs.twimg.com/profile_images/2030176214581964800/ytEL2-pP_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260315054516_twitter_com_JustMonika97899_status_2033056917309014053.json": {
       "status": "done",
@@ -9619,8 +10457,8 @@
           "https://pbs.twimg.com/profile_images/2032586700107689985/zJEUwqsc_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260315065802_twitter_com_JustMonika97899_status_2033075230328107049.json": {
       "status": "done",
@@ -9658,8 +10496,8 @@
           "https://pbs.twimg.com/profile_images/2028113867411517440/lN0F3xhh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:32",
+      "miss_count": 17
     },
     "20260316175119_twitter_com_JustMonika97899_status_2033602021530735071.json": {
       "status": "done",
@@ -9738,8 +10576,8 @@
           "https://pbs.twimg.com/profile_images/1934199642042097664/ny-1qwXS_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:36",
+      "miss_count": 17
     },
     "20260322040116_twitter_com_JustMonika97899_status_2035567463061176739.json": {
       "status": "failed",
@@ -9754,8 +10592,8 @@
           "https://pbs.twimg.com/profile_images/1971540131166535680/ICkAyUwV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:39",
+      "miss_count": 17
     },
     "20260322224824_twitter_com_JustMonika97899_status_2035851112046346369.json": {
       "status": "done",
@@ -9927,8 +10765,8 @@
           "https://pbs.twimg.com/profile_images/2008710992977362944/ooE2SguW_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260410170737_twitter_com_JustMonika97899_status_2042650722370752946.json": {
       "status": "done",
@@ -9967,8 +10805,8 @@
           "https://pbs.twimg.com/profile_images/2026599141066027012/50v9Dmba_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260410171638_twitter_com_JustMonika97899_status_2042652989899608424.json": {
       "status": "done",
@@ -10101,8 +10939,8 @@
           "https://pbs.twimg.com/profile_images/2008710992977362944/ooE2SguW_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260419103514_twitter_com_JustMonika97899_status_2045813468817928473.json": {
       "status": "done",
@@ -10161,8 +10999,8 @@
           "https://pbs.twimg.com/profile_images/2045022879562231808/TOsi7poo_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:36",
+      "miss_count": 17
     },
     "20260420124347_twitter_com_JustMonika97899_status_2046208203583783334.json": {
       "status": "done",
@@ -10235,8 +11073,8 @@
           "https://pbs.twimg.com/profile_images/1791409692666912768/FETBZ0JL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:37",
+      "miss_count": 17
     },
     "20260422185021_twitter_com_JustMonika97899_status_2047025230561063063.json": {
       "status": "failed",
@@ -10248,8 +11086,8 @@
           "https://pbs.twimg.com/profile_images/2046512778790510592/HXLV5oxs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260424143709_twitter_com_JustMonika97899_status_2047686286899875897.json": {
       "status": "failed",
@@ -10261,8 +11099,8 @@
           "https://pbs.twimg.com/profile_images/2046512778790510592/HXLV5oxs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260424172430_twitter_com_JustMonika97899_status_2047728401889517948.json": {
       "status": "failed",
@@ -10274,8 +11112,8 @@
           "https://pbs.twimg.com/profile_images/2046512778790510592/HXLV5oxs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260424172448_twitter_com_JustMonika97899_status_2047728477332480192.json": {
       "status": "failed",
@@ -10287,8 +11125,8 @@
           "https://pbs.twimg.com/profile_images/2046512778790510592/HXLV5oxs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260520181014_twitter_com_JustMonika97899_status_2057161995812802577.json": {
       "status": "done",
@@ -10392,8 +11230,8 @@
           "https://pbs.twimg.com/profile_images/2055923464910069760/gZVe8A7T_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:39",
+      "miss_count": 17
     },
     "20260523070419_twitter_com_JustMonika97899_status_2058081573858345255.json": {
       "status": "done",
@@ -10936,8 +11774,8 @@
           "https://pbs.twimg.com/profile_images/1993675220260208640/mux76pd9_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260606150834_twitter_com_JustMonika97899_status_2063276869508854075.json": {
       "status": "done",
@@ -11018,8 +11856,8 @@
           "https://pbs.twimg.com/profile_images/1993675220260208640/mux76pd9_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260607052232_twitter_com_JustMonika97899_status_2063491779253711178.json": {
       "status": "failed",
@@ -11031,8 +11869,8 @@
           "https://pbs.twimg.com/profile_images/1993675220260208640/mux76pd9_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:33",
+      "miss_count": 17
     },
     "20260607154045_twitter_com_JustMonika97899_status_2063647356286079052.json": {
       "status": "done",
@@ -11478,8 +12316,8 @@
           "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 15
+      "last_updated": "2026-12-19T18:09:36",
+      "miss_count": 16
     },
     "20260612160040_twitter_com_JustMonika97899_status_2065464308155441547.json": {
       "status": "failed",
@@ -11492,8 +12330,8 @@
           "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:36",
+      "miss_count": 17
     },
     "20260612160112_twitter_com_JustMonika97899_status_2065464443727917181.json": {
       "status": "done",
@@ -11689,8 +12527,8 @@
           "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:37",
+      "miss_count": 17
     },
     "20260613093142_twitter_com_JustMonika97899_status_2065728810977566793.json": {
       "status": "done",
@@ -11850,8 +12688,8 @@
           "https://pbs.twimg.com/profile_images/2064279049204273152/CEHlbdok_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260614160414_twitter_com_JustMonika97899_status_2066189981627105412.json": {
       "status": "done",
@@ -12086,8 +12924,8 @@
           "https://pbs.twimg.com/profile_images/2066193442460602368/1Uf4k10S_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260615201641_twitter_com_JustMonika97899_status_2066615902595174591.json": {
       "status": "done",
@@ -12203,8 +13041,8 @@
           "https://pbs.twimg.com/profile_images/2065796620063805440/IE4-d18D_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260616080000_twitter_com_JustMonika97899_status_2066792897715077239.json": {
       "status": "failed",
@@ -12218,8 +13056,8 @@
           "https://pbs.twimg.com/profile_images/2065796620063805440/IE4-d18D_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260616080150_twitter_com_JustMonika97899_status_2066793356597022734.json": {
       "status": "done",
@@ -12481,8 +13319,8 @@
           "https://pbs.twimg.com/profile_images/2063715747206176768/tSQHvfij_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260616171852_twitter_com_JustMonika97899_status_2066933542316278018.json": {
       "status": "failed",
@@ -12494,8 +13332,8 @@
           "https://pbs.twimg.com/profile_images/2063715747206176768/tSQHvfij_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260616171954_twitter_com_JustMonika97899_status_2066933802405122466.json": {
       "status": "failed",
@@ -12509,8 +13347,8 @@
           "https://pbs.twimg.com/profile_images/2063715747206176768/tSQHvfij_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260616172035_twitter_com_JustMonika97899_status_2066933973809537320.json": {
       "status": "failed",
@@ -12522,8 +13360,8 @@
           "https://pbs.twimg.com/profile_images/2063715747206176768/tSQHvfij_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260616172122_twitter_com_JustMonika97899_status_2066934171554152762.json": {
       "status": "failed",
@@ -12535,8 +13373,8 @@
           "https://pbs.twimg.com/profile_images/2063715747206176768/tSQHvfij_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260616211402_twitter_com_JustMonika97899_status_2066992724025430055.json": {
       "status": "failed",
@@ -12548,8 +13386,8 @@
           "https://pbs.twimg.com/profile_images/2063715747206176768/tSQHvfij_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 16
+      "last_updated": "2026-12-19T18:09:35",
+      "miss_count": 17
     },
     "20260625160445_twitter_com_JustMonika97899_status_2070176377408741826.json": {
       "status": "done",
@@ -13659,8 +14497,8 @@
           "https://pbs.twimg.com/profile_images/2092264793378099201/nwq8pqCe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:36:16",
-      "miss_count": 4
+      "last_updated": "2026-12-19T18:09:38",
+      "miss_count": 5
     },
     "20260828221745_twitter_com_JustMonika97899_status_2093463072107364532.json": {
       "status": "done",
@@ -13701,6 +14539,761 @@
         ]
       },
       "last_updated": "2026-09-08T07:24:17"
+    },
+    "20260908022824_twitter_com_JustMonika97899_status_2097150027399627048.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2084916830247014400/nMn0uWwQ_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260908023117_twitter_com_JustMonika97899_status_2097150754243178922.json": {
+      "status": "failed",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HRqDuwVaIAASKYD.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2089105462906220544/L4uAKHSI_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:38",
+      "miss_count": 1
+    },
+    "20260908095004_twitter_com_JustMonika97899_status_2097261176476586383.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2089105462906220544/L4uAKHSI_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260909120314_twitter_com_JustMonika97899_status_2097657078722732319.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HRwQyUNb0AAzBUS.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087781554944892928/C9ukNfyH_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:39"
+    },
+    "20260910020905_twitter_com_JustMonika97899_status_2097869941114622305.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2084916830247014400/nMn0uWwQ_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260910021354_twitter_com_JustMonika97899_status_2097871153893458053.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/1758554245819977728/X0jRqoF3_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260911052631_twitter_com_JustMonika97899_status_2098282015770767814.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260911091719_twitter_com_JustMonika97899_status_2098340098333192672.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2084916830247014400/nMn0uWwQ_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260911103110_twitter_com_JustMonika97899_status_2098358684246221127.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2018807810830770177/xgp8x96H_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260911103113_twitter_com_JustMonika97899_status_2098358697970024502.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2018807810830770177/xgp8x96H_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260911103737_twitter_com_JustMonika97899_status_2098360305235718606.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2018807810830770177/xgp8x96H_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260915172602_twitter_com_JustMonika97899_status_2099912638335738003.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2033143632866476032/wrBiDACv_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260922050926_twitter_com_JustMonika97899_status_2102263983722160554.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2079816271148023808/1pDQllIf_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2085969118986125312/0ARIqmGb_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2053029804849709056/E1bIU81S_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260927063908_twitter_com_JustMonika97899_status_2104098495879909437.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260927105746_twitter_com_JustMonika97899_status_2104163584775483859.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087092802748616704/4WPyJ9kY_normal.png"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:35"
+    },
+    "20260927105937_twitter_com_JustMonika97899_status_2104164047440826616.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HTL3hE7bYAAd96E.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/1993972386107117570/spXnw4pS_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20260929033955_twitter_com_JustMonika97899_status_2104778169966563705.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20260929171232_twitter_com_JustMonika97899_status_2104982672879821083.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087092802748616704/4WPyJ9kY_normal.png"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009010705_twitter_com_JustMonika97899_status_2108363588884922848.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009040200_twitter_com_JustMonika97899_status_2108407608973684775.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HT0LchtboAAZsjw.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2106851410344386560/rx_hCvGd_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009053926_twitter_com_JustMonika97899_status_2108432127151018451.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HT9a2CcaoAA21HX.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2083296700907839488/2A_JIihW_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009115402_twitter_com_JustMonika97899_status_2108526399854391445.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009130139_twitter_com_JustMonika97899_status_2108543413083873724.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2057030005658669056/vid/avc1/720x720/R8mjoBMbXNpE6n7P.mp4"
+        ],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2045708311782453248/dWqKOUXc_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009133322_twitter_com_JustMonika97899_status_2108551395335159959.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2052071943541817344/7iKMlWNi_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009144852_twitter_com_JustMonika97899_status_2108570395649659220.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HUMPx-HacAAImXK.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2106851410344386560/rx_hCvGd_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009165926_twitter_com_JustMonika97899_status_2108603256092131822.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2052071943541817344/7iKMlWNi_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009222516_twitter_com_JustMonika97899_status_2108685254060064931.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2107508884654977024/EE8L2z8H_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261009222736_twitter_com_JustMonika97899_status_2108685842156077383.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261010085948_twitter_com_JustMonika97899_status_2108844937416781902.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HUKZXLhagAAeZvH.jpg",
+          "https://pbs.twimg.com/media/HUKZX1sa0AESGK9.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2071108595878641664/wB1cKKmg_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261010101611_twitter_com_JustMonika97899_status_2108864160478204072.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2052071943541817344/7iKMlWNi_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261030152103_twitter_com_JustMonika97899_status_2116188640586174778.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2112106427259195392/S2w-HdT2_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261108055801_twitter_com_JustMonika97899_status_2119308437691744665.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HWgQpIKaQAARFFN.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087781554944892928/C9ukNfyH_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261111110121_twitter_com_JustMonika97899_status_2120471941299786024.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087781554944892928/C9ukNfyH_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261111181958_twitter_com_JustMonika97899_status_2120582319312708034.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2119842740267819008/rVMFXcie_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261114064440_twitter_com_JustMonika97899_status_2121494504675192846.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HW8b9BJa8AA7Nru.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2120734518873382912/Ev6EgMvx_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:39"
+    },
+    "20261116021317_twitter_com_JustMonika97899_status_2122150987930784168.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2122144988410904576/vid/avc1/720x1280/_046womHPOS-hoUZ.mp4"
+        ],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2122078248830156800/WlwqA3Yw_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261116125547_twitter_com_JustMonika97899_status_2122312678979072479.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2122078248830156800/WlwqA3Yw_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261116125728_twitter_com_JustMonika97899_status_2122313102184378803.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2122078248830156800/WlwqA3Yw_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261118131050_twitter_com_JustMonika97899_status_2123041239847317546.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HXG6SRPb0AABBnh.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261120183708_twitter_com_JustMonika97899_status_2123848132383678535.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2117895659663826944/BFrEslvv_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261122235758_twitter_com_JustMonika97899_status_2124653647971913731.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HXxJOOubAAAz-5P.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261122235838_twitter_com_JustMonika97899_status_2124653816104857619.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2122078248830156800/WlwqA3Yw_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261123000403_twitter_com_JustMonika97899_status_2124655177542312078.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087092802748616704/4WPyJ9kY_normal.png"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261123000503_twitter_com_JustMonika97899_status_2124655428948869503.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2094481389194276864/Eeh2UfEY_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261123111903_twitter_com_JustMonika97899_status_2124825050306253216.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:36"
+    },
+    "20261123112209_twitter_com_JustMonika97899_status_2124825830484480060.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HXzlzdyakAAKffg.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261123192237_twitter_com_JustMonika97899_status_2124946742148022286.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261123193650_twitter_com_JustMonika97899_status_2124950320505823602.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261123194100_twitter_com_JustMonika97899_status_2124951368008138800.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261123203956_twitter_com_JustMonika97899_status_2124966200186958198.json": {
+      "status": "done",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HX1lfAxbwAAz9JX.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261123205610_twitter_com_JustMonika97899_status_2124970283199311923.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2064736936364044289/yuYpykEm_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261123205726_twitter_com_JustMonika97899_status_2124970601324622247.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2064736936364044289/yuYpykEm_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261123211436_twitter_com_JustMonika97899_status_2124974921931710900.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [
+          "https://video.twimg.com/amplify_video/2124659776147603457/vid/avc1/1174x720/dAyGvUwzwl4JmMKW.mp4"
+        ],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2121299220225208320/09zwOkhn_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261123211552_twitter_com_JustMonika97899_status_2124975242150072786.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2123439467398856704/AD79kJoH_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261124142247_twitter_com_JustMonika97899_status_2125233672689447010.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2059382700835041280/0P7vve9h_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261128005240_twitter_com_JustMonika97899_status_2126479351789375848.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2083296124949938176/KIY_WS6A_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261209194311_twitter_com_JustMonika97899_status_2130750122640511163.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HZFyug2aYAApSmb.jpg",
+          "https://pbs.twimg.com/media/HZFyug4aAAEQFmg.jpg",
+          "https://pbs.twimg.com/media/HZFyuhAbQAAdp3e.jpg",
+          "https://pbs.twimg.com/media/HZFyug4agAAE4Fx.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2001346646291132416/UBXRH-_A_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:38"
+    },
+    "20261213144550_twitter_com_JustMonika97899_status_2132124842849955926.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HZaUn-CaoAA1dJf.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087781554944892928/C9ukNfyH_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261216180659_twitter_com_JustMonika97899_status_2133262630215397777.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [
+          "https://pbs.twimg.com/media/HZo1mkrasAAet-c.jpg"
+        ],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2087781554944892928/C9ukNfyH_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
+    },
+    "20261216181159_twitter_com_JustMonika97899_status_2133263887759999161.json": {
+      "status": "unknown",
+      "depends_on": {
+        "images": [],
+        "videos": [],
+        "avatars": [
+          "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+          "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg"
+        ]
+      },
+      "last_updated": "2026-12-19T18:09:37"
     }
   }
 }

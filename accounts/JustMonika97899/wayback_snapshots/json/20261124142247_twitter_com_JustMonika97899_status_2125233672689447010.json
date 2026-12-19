@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1806043502771593216",
+    "conversation_id": "2125233672689447010",
+    "created_at": "2026-11-24T14:22:47.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:22:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125233672689447010"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1672345798070370305",
+          "start": 3,
+          "username": "aurait_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125233672689447010",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 251
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125086828973920405",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aurait_: 许愿卡黄复婚，怎么是显卡和黄仁勋…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1806043502771593216",
+        "conversation_id": "2125233672689447010",
+        "created_at": "2026-11-24T14:22:47.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:22:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125233672689447010"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1672345798070370305",
+              "start": 3,
+              "username": "aurait_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125233672689447010",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 251
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125086828973920405",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aurait_: 许愿卡黄复婚，怎么是显卡和黄仁勋…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672345798070370305",
+        "conversation_id": "2125086828973920405",
+        "created_at": "2026-11-24T04:39:16.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:39:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125086828973920405"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125086828973920405",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 63,
+          "impression_count": 165408,
+          "like_count": 4710,
+          "quote_count": 92,
+          "reply_count": 190,
+          "retweet_count": 251
+        },
+        "reply_settings": "everyone",
+        "text": "许愿卡黄复婚，怎么是显卡和黄仁勋…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T19:15:08.000Z",
+        "description": "不键政，很温良，2006.04.08/生理女/泛性恋/友跨/dm大欢迎 本号大部分内容为欧滴/负能/自设稿件相关，直fo/点赞就是喜欢你，期待能和大家好好相处！我割🔪我o💊我吐😖 新加坡本科休学中…\n\n@xiaoyi00114514 亦❄️\n@Li_fu53036 为你祈愿\n@woaiuai0721 牢朱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 116,
+                "start": 101,
+                "username": "xiaoyi00114514"
+              },
+              {
+                "end": 132,
+                "start": 121,
+                "username": "Li_fu53036"
+              },
+              {
+                "end": 150,
+                "start": 138,
+                "username": "woaiuai0721"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mo34905",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mo34905",
+                "start": 0,
+                "url": "https://t.co/tsQcuI9PwW"
+              }
+            ]
+          }
+        },
+        "id": "1806043502771593216",
+        "is_identity_verified": false,
+        "location": "祈愿你我幸福之地",
+        "most_recent_tweet_id": "2125233672689447010",
+        "name": "Just Monika aa aa a",
+        "pinned_tweet_id": "2024213765366173830",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 278,
+          "like_count": 1988,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 663
+        },
+        "url": "https://t.co/tsQcuI9PwW",
+        "username": "JustMonika97899",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-23T20:48:24.000Z",
+        "description": "叫主人给你狗狗饼干吃🍪@komorebi126\n和狗宝宝的小窝@Kismet_021",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 11,
+                "username": "komorebi126"
+              },
+              {
+                "end": 42,
+                "start": 31,
+                "username": "Kismet_021"
+              }
+            ]
+          }
+        },
+        "id": "1672345798070370305",
+        "is_identity_verified": false,
+        "location": "妻子的被窝",
+        "most_recent_tweet_id": "2125224902924095904",
+        "name": "微熱",
+        "pinned_tweet_id": "2071074561278231004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672345798070370305/1768922351",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059382700835041280/0P7vve9h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29479,
+          "following_count": 324,
+          "like_count": 3255,
+          "listed_count": 23,
+          "media_count": 533,
+          "tweet_count": 4761
+        },
+        "url": "",
+        "username": "aurait_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

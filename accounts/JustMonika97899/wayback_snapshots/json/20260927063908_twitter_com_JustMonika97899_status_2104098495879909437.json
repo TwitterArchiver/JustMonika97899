@@ -1,0 +1,137 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1806043502771593216",
+    "conversation_id": "2104098495879909437",
+    "created_at": "2026-09-27T06:39:08.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-27T07:39:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104098495879909437"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2104098495879909437",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "有过性行为：❌\n有过男朋友：❌\n有过女朋友：✅\n户外露出：❌\n嗑过药：✅\n耍酒疯：❌\n挂过科：❌\n夜店约炮：❌\n抽过烟/用过电子烟：✅\n深吻多人：❌\n被留堂：✅\n参与斗殴：❌\n被抢救：✅\n让别人被抢救：❌\n被课堂赶出去：❌\n考试作弊：❌\n偷偷溜出家门：✅\n多次发自己情色内容：❌"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1806043502771593216",
+        "conversation_id": "2104098495879909437",
+        "created_at": "2026-09-27T06:39:08.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T07:39:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104098495879909437"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2104098495879909437",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有过性行为：❌\n有过男朋友：❌\n有过女朋友：✅\n户外露出：❌\n嗑过药：✅\n耍酒疯：❌\n挂过科：❌\n夜店约炮：❌\n抽过烟/用过电子烟：✅\n深吻多人：❌\n被留堂：✅\n参与斗殴：❌\n被抢救：✅\n让别人被抢救：❌\n被课堂赶出去：❌\n考试作弊：❌\n偷偷溜出家门：✅\n多次发自己情色内容：❌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T19:15:08.000Z",
+        "description": "不键政，很温良，2006.04.08/生理女/泛性恋 本号大部分内容为欧滴/负能/自设稿件相关，直fo/点赞就是喜欢你，期待能和大家好好相处！我割🔪我o💊我吐😖 新加坡本科休学中。。\n@Li_fu53036 为你而活 为你而死 为你而幸福\n@woaiuai0721 我们已紧紧相拥",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 92,
+                "username": "Li_fu53036"
+              },
+              {
+                "end": 132,
+                "start": 120,
+                "username": "woaiuai0721"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mo34905",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mo34905",
+                "start": 0,
+                "url": "https://t.co/tsQcuI9PwW"
+              }
+            ]
+          }
+        },
+        "id": "1806043502771593216",
+        "is_identity_verified": false,
+        "location": "祈愿你我幸福之地",
+        "most_recent_tweet_id": "2104098495879909437",
+        "name": "Just Monika aa aa a",
+        "pinned_tweet_id": "2024213765366173830",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016276372227055617/A5CyiFOh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 299,
+          "following_count": 243,
+          "like_count": 1588,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 595
+        },
+        "url": "https://t.co/tsQcuI9PwW",
+        "username": "JustMonika97899",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
